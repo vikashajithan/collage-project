@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+chroma_store/
+primordialdb.sqlite
+*.sqlite
+.DS_Store
+streamlit.log
